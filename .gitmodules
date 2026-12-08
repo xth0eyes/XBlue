@@ -1,0 +1,6 @@
+[submodule "src/remote/third_party/cpp-httplib"]
+	path = src/remote/third_party/cpp-httplib
+	url = https://github.com/yhirose/cpp-httplib.git
+[submodule "src/remote/third_party/nlohmann-json"]
+	path = src/remote/third_party/nlohmann-json
+	url = https://github.com/nlohmann/json
