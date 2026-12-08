@@ -10,7 +10,7 @@ export class VerifierClass {
 
     public SendMessageApiSchema = Joi.object({
         id: Joi.string().max(32),
-        to_id: Joi.string().max(16),
+        to_id: Joi.string().max(32),
         method: Joi.string()
     }).unknown(true);
 

@@ -1,3 +1,5 @@
+import { cloneDeep } from "lodash";
+
 export class CallerClass {
     private caller = new Map<string, Record<string, any>>();
 
@@ -19,7 +21,7 @@ export class CallerClass {
 
     getOnlineClients(): Record<string, any>[] {
         const values = Array.from(this.caller.values());
-        return values.filter(
+        return cloneDeep(values).filter(
             (cli) => {
                 return cli.role === "rat"
             }).map((cli) => {
