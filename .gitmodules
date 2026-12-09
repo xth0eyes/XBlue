@@ -4,3 +4,9 @@
 [submodule "src/remote/third_party/nlohmann-json"]
 	path = src/remote/third_party/nlohmann-json
 	url = https://github.com/nlohmann/json
+[submodule "src/remote/third_party/ixwebsocket"]
+	path = src/remote/third_party/ixwebsocket
+	url = https://github.com/machinezone/IXWebSocket
+[submodule "src/remote/third_party/libuv"]
+	path = src/remote/third_party/libuv
+	url = https://github.com/libuv/libuv
