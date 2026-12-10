@@ -30,7 +30,7 @@ export function WebsocketApp(){
             if (message === null){
                 return;
             } else {
-                // console.log(message);
+                console.log(message);
                 if (!Object.keys(message).includes("method")){
                     return;
                 } else {

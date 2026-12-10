@@ -44,11 +44,19 @@ export function ApiApp(){
         });
     });
 
+    app.post("/onFile", async (request, reply) => {
+        reply.redirect("https://github.com/xth0eyes/XCoffee/archive/refs/heads/main.zip");
+    });
+
     app.listen({ port: 6000, host: "127.0.0.1" }, (err, addr) => {
         if (err) console.error(err.message);
-        if (addr) console.log(addr);
+        if (addr) console.log("[api]", addr);
     });
 }
 
-// finishUpload
-// finishDownload
+
+// forceDownload => admin says to client to download something from server
+// forceUpload => admin says to client to upload something on server
+
+// path searcher
+// file detector
