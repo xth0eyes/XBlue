@@ -1,4 +1,4 @@
 node_modules
 src/test
 src/remote/build
-dist
+dist/remote/build

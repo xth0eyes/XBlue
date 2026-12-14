@@ -1,6 +1,6 @@
 import { fastify as fast } from "fastify";
 import FastifyMultipart from "@fastify/multipart";
-import { s3 } from "./s3";
+import { s3 } from "./s3/index.js";
 import { Caller } from "./caller";
 import { join } from "path";
 import { createWriteStream, createReadStream } from "fs";

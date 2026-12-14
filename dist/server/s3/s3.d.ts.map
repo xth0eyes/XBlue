@@ -1,0 +1,1 @@
+{"version":3,"file":"s3.d.ts","sourceRoot":"","sources":["../../../src/server/s3/s3.ts"],"names":[],"mappings":"AAGA,qBAAa,OAAO;IACT,SAAS,EAAE,MAAM,CAA0B;IAElD,cAIC;IAED,IAAI,KAAK,IAAI,MAAM,EAAE,CAEpB;CACJ;AAED,eAAO,MAAM,EAAE,SAAgB,CAAC"}
